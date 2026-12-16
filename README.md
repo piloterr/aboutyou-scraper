@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [About You Product API](#about-you-product-api) | `/v2/aboutyou/product` | 2 | Read one About You product from a product URL or a keyword. A keyword opens the first search hit. Set region when the query does not already name the shop. |
-| [About You Search API](#about-you-search-api) | `/v2/aboutyou/search` | 2 | Search an About You shop with a keyword or a search URL. Pick the country with region, or let a full link choose the shop. Cards include brand, price, and the product link. |
+| [About You Product API](#about-you-product-api) | `/v2/aboutyou/product` | 200 | Read one About You product from a product URL or a keyword. A keyword opens the first search hit. Set region when the query does not already name the shop. |
+| [About You Search API](#about-you-search-api) | `/v2/aboutyou/search` | 200 | Search an About You shop with a keyword or a search URL. Pick the country with region, or let a full link choose the shop. Cards include brand, price, and the product link. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one About You product from a product URL or a keyword. A keyword opens the first search hit. Set region when the query does not already name the shop.
 
-`GET | POST https://api.piloterr.com/v2/aboutyou/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/aboutyou/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -172,7 +172,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search an About You shop with a keyword or a search URL. Pick the country with region, or let a full link choose the shop. Cards include brand, price, and the product link.
 
-`GET | POST https://api.piloterr.com/v2/aboutyou/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/aboutyou/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -346,7 +346,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/aboutyou/product` **2**, `/v2/aboutyou/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/aboutyou/product` **200**, `/v2/aboutyou/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the About You API return?
 
